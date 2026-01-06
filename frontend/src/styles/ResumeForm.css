@@ -1,0 +1,128 @@
+/* Make the whole page scrollable */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Form container full width & height */
+.resume-form-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  overflow-y: auto;      /* Enable vertical scrolling */
+  max-height: 90vh;      /* Scroll within viewport */
+}
+
+/* ATS Score styling */
+.ats-score-display {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.score-circle {
+  width: 80px;
+  height: 80px;
+  border: 4px solid #28a745;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-number {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.score-label {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+/* Form sections */
+.form-section {
+  margin-bottom: 30px;
+}
+
+/* Inputs and textareas */
+input, textarea, select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+}
+
+.btn-add, .btn-add-small {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+.btn-remove, .btn-remove-small, .close-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* Tabs */
+.section-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.section-tabs button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #eee;
+}
+
+.section-tabs button.active {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* Responsibility & Subsections */
+.subsection {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #f7f7f7;
+  border-radius: 5px;
+}
+
+.responsibility-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 5px;
+}
